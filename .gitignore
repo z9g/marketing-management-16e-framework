@@ -1,0 +1,43 @@
+# macOS and editor state
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*~
+.idea/
+.vscode/
+
+# Python runtime and tooling caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Build, packaging, and generated output
+build/
+dist/
+*.egg-info/
+*.generated.md
+merged-*.md
+
+# Local workflow state
+.cache/
+.tmp/
+tmp/
+logs/
+.omx/state/
+.omx/logs/
+.omx/tmp/
